@@ -231,6 +231,7 @@
           "reference/env-vars/steampipe_cache_max_ttl",
           "reference/env-vars/steampipe_cache_ttl",
           "reference/env-vars/steampipe_database_password",
+          "reference/env-vars/steampipe_database_socket_dir",
           "reference/env-vars/steampipe_database_ssl_password",
           "reference/env-vars/steampipe_database_start_timeout",
           "reference/env-vars/steampipe_diagnostic_level",
