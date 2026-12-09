@@ -143,6 +143,6 @@ powerpipe benchmark run benchmark.cis_v140 --search-path-prefix aws_prod
 - [.search_path_prefix meta-command](https://steampipe.io/docs/reference/dot-commands/search_path_prefix)
 - [.search_path meta-command](https://steampipe.io/docs/reference/dot-commands/search_path)
 - [PostgreSQL Schema Search Path documentation](https://www.postgresql.org/docs/current/ddl-schemas.html#DDL-SCHEMAS-PATH)
-- [database options](https://steampipe.io/docs/reference/config-files/database)
+- [database options](/docs/reference/config-files/options#database-options)
 - [cli reference - steampipe query](https://steampipe.io/docs/reference/cli/query)
 - [cli reference - Powerpipe](https://powerpipe.io/docs/reference/cli)
